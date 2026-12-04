@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//         function hitungnilai(){
+//     let PABP = Number(prompt ("masukan nilai PABP"))
+//     let MTK = Number(prompt ("masukan nilai MTK"))
+//     let DPK = Number(prompt ("masukan nilai DPK"))
+
+//     let ratarata = (PABP + MTK + DPK)/ 3
+//     if (ratarata >80 && ratarata <100){
+//       return "A"
+//     }else if (ratarata >75 && ratarata <79){
+//       return "B"
+//     }else if (ratarata >65 & ratarata <74){
+//       return "C"
+//     }else if (ratarata >45 && ratarata <64){
+//       return "D"
+//     }else if (ratarata >0 && ratarata <44){
+//       return"E"
+//     }else{
+//       return "K"
+//     }
+//   }
+//     alert (hitungnilai())
+
+    // no 2
+// let kode = prompt("masukkan no kode pegawai"); // 22505197803
+
+// function dataPegawai(kode) {
+//     let golongan  = kode.substring(0, 1);
+//     let tanggal   = kode.substring(1, 3);
+//     let bulan     = kode.substring(3, 5);
+//     let tahun     = kode.substring(5, 9);
+//     let nomorUrut = kode.substring(9, 11);
+
+//     let namaBulan = [
+//         "JANUARI", "FEBRUARI", "MARET",
+//         "APRIL", "MEI", "JUNI",
+//         "JULI", "AGUSTUS", "SEPTEMBER",
+//         "OKTOBER", "NOVEMBER", "DESEMBER"
+//     ];
+
+//     let bulanLahir = namaBulan[parseInt(bulan) - 1];
+
+   
+//     alert(
+//   `Golongan      : ${golongan}\n` +
+//   `Tanggal Lahir : ${tanggal} ${bulanLahir} ${tahun}\n` +
+//   `Nomor Urut    : ${parseInt(nomorUrut)}`
+// );
+// }
+
+// dataPegawai(kode);
+
+
+    //no 3
+
+function tambahDetik() {
+    let jam = parseInt(prompt("Masukkan jam:"));
+    let menit = parseInt(prompt("Masukkan menit:"));
+    let detik = parseInt(prompt("Masukkan detik:"));
+
+    detik++;
+
+    if (detik == 60) {
+        detik = 0;
+        menit++;
+
+        if (menit == 60) {
+            menit = 0;
+            jam++;
+
+            if (jam == 24) {
+                jam = 0;
+            }
+        }
+    }
+
+    alert(
+        "Waktu setelah ditambah 1 detik: " +
+        String(jam).padStart(2, "0") + ":" +
+        String(menit).padStart(2, "0") + ":" +
+        String(detik).padStart(2, "0")
+    );
+}
+
+tambahDetik();
+
+
+    </script>
+</body>
+</html>

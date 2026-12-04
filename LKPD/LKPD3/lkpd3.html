@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //no 1
+        function hitungharga(berat = number(prompt("masukan berat"))){
+    let hargaSD = (berat * 500) * 100
+    let diskon = hargaSD * 0.05
+    let hargaSetelahDiskon = hargaSD - diskon
+    alert(
+      "total harga sebelum diskon"
+    )
+   }
+
+
+   //no 2
+   let angka = Number(prompt("masukan bilangan bulat"))
+   function hitungangka(){
+    let satuan = angka % 10
+    let puluhan = Math.floor ((angka % 100) / 10)
+    let ratusan = Math.floor ((angka % 1000) / 100)
+
+    alert(`${ratusan} ${puluhan} ${satuan}`)
+   }
+   hitungangka(angka)
+
+   //no 3
+   let suhu = Number(prompt("masukan suhu"))
+   function hitungsuhu (){
+    let celcius = (suhu - 32)/ 1.8
+       if (celcius > 300){
+        return "panas"
+       }else if (celcius < 250){
+        return "dingin"
+       }else{
+        return "normal"
+       }
+   }
+    </script>
+</body>
+</html>

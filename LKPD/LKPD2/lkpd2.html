@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+
+         // nomor 1 //
+        let nama =prompt("masukan nama");
+        let gajiPokok =Number(prompt("Masukan gaji"));
+
+        let tunjangan = gajiPokok * 0.2;
+        let pajak = (gajiPokok + tunjangan) * 0.15;
+        let gajiBersih = gajiPokok + tunjangan - pajak;
+
+        
+        alert(`
+        
+               SLIP GAJI KARYAWAN
+        
+
+        Nama Karyawan : ${nama}
+        ──────────────────────────────
+        Gaji Pokok    : Rp ${gajiPokok}
+        Tunjangan     : Rp ${tunjangan}
+        Pajak         : Rp ${pajak}
+        ──────────────────────────────
+        Gaji Bersih   : Rp ${gajiBersih}
+
+        
+                TERIMA KASIH!
+        
+        `);
+
+
+
+
+        // Nomor 2 //
+        let jam = Number(prompt("Masukan jam"));
+        let menit = Number(prompt("Masukan menit"));
+        let detik = Number(prompt("Masukan detik"));
+        let total_detik = (jam * 3600) + (menit * 60) + detik
+        alert(`
+        
+               KONVERSI WAKTU         
+        
+
+        Jam       : ${jam}
+        Menit     : ${menit}
+        Detik     : ${detik}
+
+        
+                HASIL KONVERSI        
+        
+
+        Total detik:
+        ${total_detik} detik
+        `);
+
+        // Nomor 3 //
+        const totalDetik =Number(prompt("Masukan total detik"));
+
+        const Jam = Math.floor(totalDetik / 3600);
+        const sisaDetikJam = totalDetik % 3600;
+
+        const Menit = Math.floor(sisaDetikJam / 60);
+        const sisaDetikMenit = sisaDetikJam % 60;
+
+        alert(`
+        
+                KONVERSI WAKTU
+        
+
+        Jam                  : ${Jam}
+        Sisa detik jam       : ${sisaDetikJam}
+        Menit                : ${Menit}
+        Sisa detik menit     : ${sisaDetikMenit}
+
+        
+                HASIL KONVERSI
+        
+
+        ${Jam} jam, ${Menit} menit, ${sisaDetikMenit} detik.
+        `);
+
+    
+
+
+hitungGaji();
+    </script>
+</body>
+</html>
